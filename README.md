@@ -92,29 +92,6 @@ learning.rust   "the borrow checker and i are getting to know each other"
 
 ---
 
-## favourites
-
-```
-$ tree ~/favourites
-favourites
-├── games
-│   ├── a-space-for-the-unbound
-│   ├── omori
-│   ├── undertale
-│   ├── limbus-company
-│   ├── wuthering-waves      # carlotta.
-│   └── punishing-gray-raven
-├── anime
-│   ├── bocchi-the-rock
-│   ├── violet-evergarden
-│   ├── k-on
-│   └── vinland-saga
-└── music
-    └── anything that hits different at 2am :0
-```
-
----
-
 ## contact
 
 <div align="center">
